@@ -1,6 +1,6 @@
 # 📰 Álgebra News Agent
 
-Agente inteligente en Python diseñado para la ingesta, filtrado, redacción y distribución automatizada de boletines de noticias ejecutivas (*newsletters*) sobre gobernanza de datos, inteligencia artificial y transformación digital.
+Agente inteligente en Python desarrollado por **[Álgebra Labs](https://algebra.com.co)** para la ingesta, filtrado, redacción y distribución automatizada de boletines de noticias ejecutivas (*newsletters*) sobre gobernanza de datos, inteligencia artificial y transformación digital.
 
 ---
 
@@ -31,7 +31,7 @@ Agente inteligente en Python diseñado para la ingesta, filtrado, redacción y d
 
 1. **Clonar el repositorio** (o descargar el código):
    ```bash
-   git clone https://github.com/tu-usuario/algebra-news-agent.git
+   git clone https://github.com/azure-aholguin/algebra-news-agent.git
    cd algebra-news-agent
    ```
 
@@ -114,6 +114,16 @@ El script realizará las siguientes acciones:
 5. Generar las distintas perspectivas de redacción.
 6. Renderizar la plantilla HTML (`templates/newsletter.html`).
 7. Despachar el boletín vía Microsoft 365.
+
+## 🏢 Acerca de Álgebra Labs
+
+Este proyecto fue desarrollado por **[Álgebra Labs](https://algebra.com.co)**, firma experta en consultoría e implementación de soluciones tecnológicas avanzadas:
+- **Gobernanza e Interoperabilidad de Datos**: Diseño e implementación de *Data Spaces* y marcos de intercambio seguro.
+- **Producción Estadística y GSBPM**: Modernización de sistemas de microdatos y automatización del ciclo de vida estadístico.
+- **Inteligencia Artificial Aplicada**: Desarrollo de agentes inteligentes, sistemas RAG y automatización estratégica.
+
+🌐 Visita nuestro sitio web: **[https://algebra.com.co](https://algebra.com.co)**  
+✉️ Contacto: [contacto@algebra.com.co](mailto:contacto@algebra.com.co)
 
 ---
 
