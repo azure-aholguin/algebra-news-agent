@@ -115,6 +115,37 @@ El script realizará las siguientes acciones:
 6. Renderizar la plantilla HTML (`templates/newsletter.html`).
 7. Despachar el boletín vía Microsoft 365.
 
+---
+
+## 🧠 Personalización de Prompts y Adaptación a Otros Sectores
+
+Toda la lógica de comportamiento e inteligencia del agente se encuentra desacoplada del código dentro de la carpeta [`prompts/`](prompts/) y la configuración de búsqueda en [`config/queries.txt`](config/queries.txt). Esto permite adaptar el agente a cualquier otra industria (finanzas, salud, legal, ciberseguridad, etc.) sin tocar el código fuente Python.
+
+### 📁 Estructura de Prompts
+
+#### 1. [`prompts/filtro_lote.txt`](prompts/filtro_lote.txt) — *Evaluación y Puntuación*
+- **Propósito**: Recibe un lote de noticias brutas desde SerpApi y las califica del **1 al 10** según su relevancia comercial/estratégica, asignándoles un eje temático.
+- **Variable requerida**: `{noticias_texto}` (inyectada automáticamente por el código).
+- **Cómo adaptarlo**:
+  - Modifica el rol del agente en la primera línea.
+  - Ajusta los criterios temáticos de los puntos 3 al 8 según tu industria objetivo.
+  - ⚠️ *Regla*: Mantén la instrucción final intacta para que la IA siga respondiendo en formato JSON estricto (`{"evaluaciones": [...]}`).
+
+#### 2. [`prompts/redactor.txt`](prompts/redactor.txt) — *Redacción Multitarget*
+- **Propósito**: Toma cada noticia aprobada y genera 3 versiones del titular y resumen adaptadas a distintos perfiles de audiencia (`cio`, `publico`, `clevel`).
+- **Variables requeridas**: `{eje}`, `{titulo}`, `{snippet}`, `{url}`.
+- **Cómo adaptarlo**:
+  - Cambia las directrices editoriales y el tono de voz de la firma.
+  - Ajusta o reemplaza los perfiles de audiencia (ej. en lugar de `cio` o `clevel` puedes orientarlo a `desarrolladores`, `analistas` o `marketing`).
+  - ⚠️ *Regla*: Conserva la estructura de llaves JSON para que no falle la integración con la plantilla HTML.
+
+#### 3. [`config/queries.txt`](config/queries.txt) — *Temas de Búsqueda*
+- **Propósito**: Lista de búsquedas enviadas a Google News vía SerpApi. El script selecciona dinámicamente 2 búsquedas por ejecución en rotación.
+- **Cómo adaptarlo**:
+  - Edita el archivo poniendo una frase de búsqueda clave por línea (ej. `inteligencia artificial banca retail`, `normativa ciberseguridad colombia`, etc.).
+
+---
+
 ## 🏢 Acerca de Álgebra Labs
 
 Este proyecto fue desarrollado por **[Álgebra Labs](https://algebra.com.co)**, firma experta en consultoría e implementación de soluciones tecnológicas avanzadas:
