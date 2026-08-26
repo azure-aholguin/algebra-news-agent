@@ -1,0 +1,21 @@
+# Entornos
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de datos
+*.db
+*.sqlite3
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
