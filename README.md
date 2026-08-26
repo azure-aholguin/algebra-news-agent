@@ -117,19 +117,6 @@ El script realizará las siguientes acciones:
 
 ---
 
-## 🛡️ Doble Inspección de Seguridad y Buenas Prácticas para GitHub
-
-### ⚠️ Regla de Oro
-**NUNCA subas el archivo `.env` real a GitHub o a ningún repositorio público ni privado.**
-
-### Medidas de Seguridad Implementadas:
-1. **Archivo `.gitignore` Configurado**: El archivo `.env` original está excluido explícitamente en el [.gitignore](.gitignore) para evitar que Git rastree tus claves privadas o contraseñas.
-2. **Plantilla Limpia (`.env.example`)**: Se provee únicamente una estructura de demostración con valores ficticios (`tu_gemini_api_key_aqui`, UUIDs en ceros, etc.).
-3. **Escaneo de Fugas de Datos Realizado**: Se ha efectuado un doble escaneo de seguridad en todo el código fuente del proyecto (`main.py`, `services/`, `config/`, `prompts/`), confirmando que **no existen credenciales, tokens ni claves API expuestas**.
-4. **Almacenamiento Local**: Los archivos de base de datos (`*.db`), logs (`logs/`) y carpetas virtuales (`venv/`) también se encuentran excluidos en Git.
-
----
-
 ## 📄 Licencia
 
 Este proyecto está liberado bajo la Licencia **MIT**. Eres libre de usarlo, modificarlo, adaptarlo y distribuirlo para proyectos personales o comerciales.
