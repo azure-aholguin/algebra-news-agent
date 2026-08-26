@@ -132,4 +132,4 @@ El script realizará las siguientes acciones:
 
 ## 📄 Licencia
 
-Este proyecto es de uso privado e interno para gestión de inteligencia corporativa y divulgación tecnológica.
+Este proyecto está liberado bajo la Licencia **MIT**. Eres libre de usarlo, modificarlo, adaptarlo y distribuirlo para proyectos personales o comerciales.
